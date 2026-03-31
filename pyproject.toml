@@ -1,0 +1,22 @@
+# pyproject.toml replaces the setup.py file
+# it allows pip to install the correct dependencies
+# using what it finds in 'requires' below
+# Note: also requires `brew install tesseract`
+
+[project]
+name = "ed_ops_data"
+version = "0.1.0"
+description = "Extracting ED operations data into a pandas dataframe"
+dependencies = ["pandas", 
+                "python-docx",
+                "Pillow",
+                "pytesseract",
+                "rapidfuzz"]
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["ed_analysis*"]

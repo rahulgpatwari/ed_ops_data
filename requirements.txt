@@ -1,0 +1,3 @@
+requests==0.2.4
+pandas
+(leave blank if no requirements) 
