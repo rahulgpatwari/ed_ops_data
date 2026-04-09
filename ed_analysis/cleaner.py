@@ -55,7 +55,7 @@ METRIC_MAP = {
     "LWes":                          "LWBS (%)",
     "Absconded":                     "Absconded (%)",
     "Left Before Triage":            "Left Before Triage (%)",
-    "Total":                         "LWBS Total (%)",
+    "Total":                         "LWOT Total (%)",
 }
 
 UNIT_TOKENS = {"minutes", "people", "patients", "pph", "shifts", "shift", "ominutes"}

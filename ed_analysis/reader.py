@@ -70,8 +70,7 @@ def _get_start_dates_from_filename(filepath):
 #    first_line = text_top.split("\n")[0]
 #    first_line = re.sub(r"\s*-\s*", "-", first_line)
 #    matches = re.findall(r"\d+/\d+\-\d+/\d+",first_line)
-#    # drop_last_word = first_line.split( )[1:-1]
-#    return matches
+#    # drop_last_word = first_line.split( )[1:-1] #    return matches
 
 
 # def _get_year_from_filename(filepath): 
@@ -106,6 +105,6 @@ def read_ops_file(file):
 
     start_dates = _get_start_dates_from_filename(file)
     img = _get_image(file)
-    text = _get_text_from_image(img)
+    raw_text = _get_text_from_image(img)
 
-    return (start_dates, text)
+    return (raw_text, start_dates)
